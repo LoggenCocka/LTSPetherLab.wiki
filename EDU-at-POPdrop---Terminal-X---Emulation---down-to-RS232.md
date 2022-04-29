@@ -9,7 +9,7 @@ integrating IoT
 
 take a snail path
 
-a write a email 
+and write a email 
 
 
 
